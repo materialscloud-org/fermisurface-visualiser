@@ -1,5 +1,16 @@
 # Materials Cloud fermisurface visualiser
 
+> [!WARNING]
+> **This repository has been archived and superseded by the [Brillouin Zone Visualizer](https://github.com/materialscloud-org/brillouinzone-visualizer).**
+> Where that visualizer supports parsing BXSF files directly
+>
+> Since this package was not used publically it will be deleted once the data from Natasha is finalized.
+> For now this exists since the python code is on PyPI.
+>
+> If this is still here By April 2026. Contact Bud and see if it can be removed.
+
+
+
 This repository contains
 
 - ./convert-bxsf - a python package that allows conversion from a single bxsf file to a web-friendly json file.
